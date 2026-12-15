@@ -1,0 +1,126 @@
+/* taskfilter.css */
+@import url('https://googleapis.com');
+
+.task-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
+  background-color: #ffffff;
+  border: 1px solid #ece8f3;
+  border-radius: 16px;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  box-shadow: 0 4px 16px rgba(30, 27, 46, 0.03);
+}
+
+/* --- Search Input Pill (Matches top mockup search bar) --- */
+.filter-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 220px;
+  background-color: #ece8f3;
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.filter-search:focus-within {
+  background-color: #f6f4fa;
+  border-color: #583596;
+  box-shadow: 0 0 0 3px rgba(88, 53, 150, 0.12);
+}
+
+.filter-search svg {
+  color: #7c778b;
+  flex-shrink: 0;
+}
+
+.filter-search input {
+  width: 100%;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  color: #1e1b2e;
+}
+
+.filter-search input::placeholder {
+  color: #7c778b;
+}
+
+/* --- Inline Pill Dropdown Groups (Matches "Filter: All v" & "Sort: Priority v") --- */
+.filter-group {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #f6f4fa;
+  border: 1px solid #e4ddf0;
+  padding: 8px 14px;
+  border-radius: 12px;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.filter-group:hover {
+  border-color: #c7bce0;
+  background-color: #f1edf8;
+}
+
+.filter-group:focus-within {
+  border-color: #583596;
+  box-shadow: 0 0 0 3px rgba(88, 53, 150, 0.12);
+}
+
+.filter-group label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #7c778b;
+  white-space: nowrap;
+  margin: 0;
+}
+
+.filter-group label::after {
+  content: ":";
+}
+
+.filter-group label svg {
+  color: #583596;
+}
+
+.filter-group select {
+  border: none;
+  background: transparent;
+  outline: none;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  color: #1e1b2e;
+  cursor: pointer;
+  padding-right: 4px;
+}
+
+.filter-group select option {
+  background-color: #ffffff;
+  color: #1e1b2e;
+  font-weight: 500;
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 900px) {
+  .filter-search {
+    flex: 1 1 100%;
+  }
+
+  .filter-group {
+    flex: 1 1 auto;
+    justify-content: space-between;
+  }
+}

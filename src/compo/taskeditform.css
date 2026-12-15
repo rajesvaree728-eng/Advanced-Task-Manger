@@ -1,0 +1,139 @@
+/* taskeditform.css */
+@import url('https://googleapis.com');
+
+.task-edit-form {
+  display: flex;
+  flex-direction: column;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.task-edit-form h3 {
+  margin: 0 0 14px 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: #1e1b2e;
+  letter-spacing: -0.01em;
+}
+
+/* --- Form Labels --- */
+.task-edit-form label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #5b556b;
+  margin-bottom: 5px;
+}
+
+/* --- Text, Date, Time & Select Inputs --- */
+.task-edit-form input[type="text"],
+.task-edit-form input[type="date"],
+.task-edit-form input[type="time"],
+.task-edit-form select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 9px 12px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  border: 1px solid #dcd4ea;
+  background-color: #ffffff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  color: #1e1b2e;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.task-edit-form input[type="text"]:focus,
+.task-edit-form input[type="date"]:focus,
+.task-edit-form input[type="time"]:focus,
+.task-edit-form select:focus {
+  border-color: #583596;
+  box-shadow: 0 0 0 3px rgba(88, 53, 150, 0.14);
+}
+
+/* --- Custom Purple Range Slider --- */
+.task-edit-form input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  background: #dcd4ea;
+  border-radius: 999px;
+  outline: none;
+  margin: 6px 0 18px 0;
+  cursor: pointer;
+}
+
+.task-edit-form input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #583596;
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 6px rgba(88, 53, 150, 0.35);
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.task-edit-form input[type="range"]::-webkit-slider-thumb:hover {
+  background: #47297c;
+  transform: scale(1.12);
+}
+
+.task-edit-form input[type="range"]::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #583596;
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 6px rgba(88, 53, 150, 0.35);
+  cursor: pointer;
+}
+
+/* --- Action Buttons (Save & Cancel) --- */
+.edit-form-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 2px;
+}
+
+.edit-form-actions button {
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+/* Primary Save Button */
+.edit-form-actions button:first-child {
+  border: none;
+  background-color: #583596;
+  color: #ffffff;
+}
+
+.edit-form-actions button:first-child:hover {
+  background-color: #47297c;
+}
+
+/* Secondary Cancel Button */
+.edit-form-actions button:last-child {
+  border: 1px solid #d5cde4;
+  background-color: #ffffff;
+  color: #5b556b;
+}
+
+.edit-form-actions button:last-child:hover {
+  background-color: #ece8f3;
+  color: #1e1b2e;
+}
+
+.edit-form-actions button:active {
+  transform: scale(0.98);
+}

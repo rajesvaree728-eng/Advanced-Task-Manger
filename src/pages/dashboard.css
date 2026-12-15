@@ -1,0 +1,80 @@
+/* dashboard.css */
+@import url('https://googleapis.com');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #f6f4fa;
+  color: #1e1b2e;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* --- Main App Shell (Sidebar + Main Workspace) --- */
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  background-color: #f6f4fa;
+}
+
+/* --- Main Content Column --- */
+.dashboard-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 24px 32px 48px 32px;
+}
+
+/* Make Header sit flush with the soft dashboard aesthetic */
+.dashboard-main .dashboard-header {
+  border-radius: 18px;
+  border: 1px solid #ece8f3;
+  box-shadow: 0 4px 16px rgba(30, 27, 46, 0.03);
+}
+
+/* --- "Today's Tasks" Section Heading --- */
+.dashboard-main > h1 {
+  margin: 4px 0 -6px 0;
+  font-size: 24px;
+  font-weight: 700;
+  color: #1e1b2e;
+  letter-spacing: -0.02em;
+}
+
+/* --- 3-Column Summary Cards Grid --- */
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+/* --- Responsive Breakpoints --- */
+@media (max-width: 1024px) {
+  .dashboard-main {
+    padding: 20px 24px 40px 24px;
+    gap: 20px;
+  }
+
+  .summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-layout {
+    flex-direction: column;
+  }
+
+  .dashboard-main {
+    padding: 16px 16px 32px 16px;
+  }
+
+  .summary-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,200 @@
+/* taskcard.css */
+@import url('https://googleapis.com');
+
+.task-card {
+  background-color: #f4f1f8;
+  border-radius: 16px;
+  padding: 20px;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  border: 1px solid transparent;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.task-card:hover {
+  transform: translateY(-2px);
+  border-color: #dcd4ea;
+  box-shadow: 0 8px 20px rgba(88, 53, 150, 0.08);
+}
+
+.task-card-content {
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- Top Row: Date & Edit/Delete Icons --- */
+.task-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.task-card-top > span {
+  font-size: 13px;
+  font-weight: 500;
+  color: #8b8698;
+}
+
+.task-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.task-actions button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: none;
+  background: transparent;
+  border-radius: 8px;
+  color: #8b8698;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.task-actions button:hover {
+  background-color: #e6e0f0;
+  color: #583596;
+}
+
+.task-actions button:last-child:hover {
+  background-color: #fde8e8;
+  color: #c85a32;
+}
+
+/* --- Title & Category --- */
+.task-card-content h3 {
+  margin: 0 0 4px 0;
+  font-size: 17px;
+  font-weight: 700;
+  color: #1e1b2e;
+  letter-spacing: -0.01em;
+}
+
+.task-card-content > p {
+  margin: 0 0 12px 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: #7c778b;
+}
+
+/* --- Schedule Row --- */
+.task-schedule {
+  margin-bottom: 14px;
+}
+
+.task-schedule span {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 500;
+  color: #583596;
+  background-color: #e8e1f5;
+  padding: 4px 10px;
+  border-radius: 8px;
+}
+
+/* --- Priority & Status Pill Badges (Exact Mockup Colors) --- */
+.task-badges {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.task-badges span {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 8px;
+  text-transform: capitalize;
+}
+
+/* Priority Pills */
+.priority-high {
+  background-color: #f9d8ce;
+  color: #b54d2b;
+}
+
+.priority-medium {
+  background-color: #f6e2cb;
+  color: #b0732d;
+}
+
+.priority-low {
+  background-color: #d6efe5;
+  color: #2f7d5d;
+}
+
+/* Status Pills */
+.status-done {
+  background-color: #d6efe5;
+  color: #2f7d5d;
+}
+
+.status-unfinished,
+.status-pending,
+.status-in-progress {
+  background-color: #e4ddf0;
+  color: #583596;
+}
+
+/* --- Progress Section & Bar --- */
+.task-progress {
+  margin-bottom: 16px;
+}
+
+.progress-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #1e1b2e;
+}
+
+.progress-track {
+  width: 100%;
+  height: 7px;
+  background-color: #e2dced;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: #583596;
+  border-radius: 999px;
+  transition: width 0.3s ease;
+}
+
+/* --- Complete / Toggle Status Button --- */
+.complete-task-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 10px;
+  background-color: #583596;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.complete-task-btn:hover {
+  background-color: #47297c;
+}
+
+.complete-task-btn:active {
+  transform: scale(0.99);
+}

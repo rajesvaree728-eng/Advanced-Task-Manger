@@ -1,0 +1,153 @@
+/* header.css */
+@import url('https://googleapis.com');
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 32px;
+  background-color: #ffffff;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  gap: 24px;
+}
+
+/* --- Left Section (Greeting & Subtitle) --- */
+.header-left h2 {
+  margin: 0 0 4px 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #1e1b2e;
+  letter-spacing: -0.02em;
+}
+
+.header-left p {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 400;
+  color: #8b8698;
+}
+
+/* --- Right Section (Search, Bell, Profile) --- */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Search Bar (Matches "Search tasks, projects..." pill) */
+.header-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #ece8f3;
+  padding: 10px 18px;
+  border-radius: 12px;
+  width: 280px;
+  transition: box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.header-search:focus-within {
+  background-color: #f6f4fa;
+  box-shadow: 0 0 0 2px #583596;
+}
+
+.header-search svg {
+  color: #7c778b;
+  flex-shrink: 0;
+}
+
+.header-search input {
+  border: none;
+  background: transparent;
+  outline: none;
+  width: 100%;
+  font-family: inherit;
+  font-size: 14px;
+  color: #1e1b2e;
+}
+
+.header-search input::placeholder {
+  color: #7c778b;
+}
+
+/* Notification Bell Button */
+.notification-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  border: 1px solid #e6e1ef;
+  background-color: #ffffff;
+  color: #583596;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.notification-btn:hover {
+  background-color: #ece8f3;
+  border-color: #d5cde4;
+}
+
+/* Profile Card (Styled after the Kim Namjoon top-right pill) */
+.header-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background-color: #c7bce0;
+  padding: 8px 18px 8px 10px;
+  border-radius: 16px;
+}
+
+.profile-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: #583596;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.header-profile div:last-child {
+  display: flex;
+  flex-direction: column;
+}
+
+.header-profile h4 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: #1e1b2e;
+  line-height: 1.2;
+}
+
+.header-profile span {
+  font-size: 12px;
+  font-weight: 500;
+  color: #4f4665;
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 900px) {
+  .dashboard-header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 16px 20px;
+  }
+
+  .header-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .header-search {
+    flex: 1;
+    width: auto;
+  }
+}

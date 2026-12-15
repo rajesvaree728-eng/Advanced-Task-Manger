@@ -1,0 +1,178 @@
+/* tasksprogress.css */
+@import url('https://googleapis.com');
+
+.tasks-progress-card {
+  background-color: #ffffff;
+  border: 1px solid #ece8f3;
+  border-radius: 20px;
+  padding: 24px;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  box-shadow: 0 4px 16px rgba(30, 27, 46, 0.03);
+}
+
+/* --- Top Header --- */
+.tp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.tp-header h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e1b2e;
+  letter-spacing: -0.02em;
+}
+
+.tp-select {
+  padding: 7px 14px;
+  border-radius: 10px;
+  border: 1px solid #ece8f3;
+  background-color: #f6f4fa;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  color: #4f4665;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.tp-select:hover,
+.tp-select:focus {
+  border-color: #583596;
+  background-color: #ffffff;
+}
+
+/* --- Body Split: Chart (Left) + Metrics (Right) --- */
+.tp-body {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+/* --- Left Bar Chart --- */
+.tp-chart {
+  flex: 1;
+  display: flex;
+  align-items: stretch;
+  gap: 18px;
+}
+
+.tp-y-axis {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-bottom: 2px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #8b8698;
+  text-align: right;
+  user-select: none;
+}
+
+.tp-bars-area {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.tp-bar-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+}
+
+/* Full-height light lavender capsule track */
+.tp-bar-track {
+  width: 11px;
+  height: 195px;
+  background-color: #e6dff2;
+  border-radius: 999px;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+/* Deep purple active progress bar */
+.tp-bar-fill {
+  width: 100%;
+  background-color: #583596;
+  border-radius: 999px;
+  transition: height 0.35s ease;
+}
+
+.tp-day-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #5b556b;
+}
+
+/* --- Right Metrics Stack --- */
+.tp-metrics {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+  min-width: 125px;
+  padding: 4px 0 18px 0;
+}
+
+.tp-metric-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.tp-metric-title {
+  font-size: 12px;
+  font-weight: 500;
+  color: #7c778b;
+}
+
+.tp-metric-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tp-metric-row strong {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e1b2e;
+  letter-spacing: -0.02em;
+}
+
+/* Warm Peach/Terracotta Percentage Pill */
+.tp-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3px 8px;
+  border-radius: 8px;
+  background-color: #f3c6ae;
+  color: #8c4322;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* --- Responsive Stack on Narrow Screens --- */
+@media (max-width: 600px) {
+  .tp-body {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .tp-metrics {
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding-bottom: 0;
+  }
+}

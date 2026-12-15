@@ -1,0 +1,89 @@
+/* tasklist.css */
+@import url('https://googleapis.com');
+
+.task-list-section {
+  background-color: #ffffff;
+  border: 1px solid #ece8f3;
+  border-radius: 18px;
+  padding: 24px;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  box-shadow: 0 4px 16px rgba(30, 27, 46, 0.03);
+}
+
+/* --- Section Header & Task Count Pill --- */
+.task-list-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.task-list-header h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e1b2e;
+  letter-spacing: -0.02em;
+}
+
+.task-list-header span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  height: 24px;
+  padding: 0 8px;
+  border-radius: 999px;
+  background-color: #d6c8eb;
+  color: #583596;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* --- 3-Column Card Grid (Matches Mockup Project Row) --- */
+.task-list-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  align-items: start;
+}
+
+/* --- Empty State Card --- */
+.empty-tasks {
+  text-align: center;
+  padding: 48px 24px;
+  background-color: #f6f4fa;
+  border: 1px dashed #d5cde4;
+  border-radius: 16px;
+}
+
+.empty-tasks h3 {
+  margin: 0 0 6px 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: #1e1b2e;
+}
+
+.empty-tasks p {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: #7c778b;
+}
+
+/* --- Responsive Grid Breakpoints --- */
+@media (max-width: 1100px) {
+  .task-list-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .task-list-section {
+    padding: 18px;
+  }
+
+  .task-list-grid {
+    grid-template-columns: 1fr;
+  }
+}

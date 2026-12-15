@@ -1,0 +1,109 @@
+/* taskform.css */
+@import url('https://googleapis.com');
+
+.task-form-section {
+  background-color: #ffffff;
+  border: 1px solid #ece8f3;
+  border-radius: 18px;
+  padding: 24px;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  box-shadow: 0 4px 16px rgba(30, 27, 46, 0.03);
+}
+
+.task-form-section h2 {
+  margin: 0 0 18px 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e1b2e;
+  letter-spacing: -0.02em;
+}
+
+/* --- Responsive Grid Form Layout --- */
+.task-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+/* Make Task Title span full width at the top */
+.task-form .form-group:first-child {
+  grid-column: 1 / -1;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #5b556b;
+}
+
+/* --- Inputs & Dropdowns --- */
+.form-group input,
+.form-group select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 14px;
+  border-radius: 12px;
+  border: 1px solid #e2dced;
+  background-color: #f6f4fa;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  color: #1e1b2e;
+  outline: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-group input::placeholder {
+  color: #8b8698;
+}
+
+.form-group input:hover,
+.form-group select:hover {
+  border-color: #c7bce0;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  background-color: #ffffff;
+  border-color: #583596;
+  box-shadow: 0 0 0 3px rgba(88, 53, 150, 0.14);
+}
+
+/* --- Primary Submit Button (Matches "+ Add Task" & "Today's schedule" CTA) --- */
+.add-task-btn {
+  grid-column: 1 / -1;
+  margin-top: 4px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  background-color: #583596;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(88, 53, 150, 0.22);
+  transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.add-task-btn:hover {
+  background-color: #47297c;
+  box-shadow: 0 6px 16px rgba(88, 53, 150, 0.3);
+}
+
+.add-task-btn:active {
+  transform: scale(0.99);
+}
+
+/* --- Mobile Single-Column Stack --- */
+@media (max-width: 600px) {
+  .task-form {
+    grid-template-columns: 1fr;
+  }
+}
